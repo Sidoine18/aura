@@ -1,0 +1,20 @@
+@import "tailwindcss";
+html,body,#root{height:100%;margin:0;background:#07152F;color:#F5FAFF;font-family:Manrope,system-ui,sans-serif}
+h1{font-family:Fraunces,Georgia,serif;font-weight:300}
+.ctl{min-height:44px;padding:0 16px;border-radius:99px;font-size:14px;border:1px solid #f5faff33;background:#07152fb3;cursor:pointer}
+.ctl:hover{border-color:#73E8FF}.ctl:focus-visible{outline:2px solid #F5D78E;outline-offset:2px}
+.ctl[aria-pressed="true"]{background:#F5D78E;color:#07152F}
+.title{position:absolute;pointer-events:none;left:20px;right:20px;top:calc(20px + env(safe-area-inset-top));animation:in .8s ease-out both}
+.dock{position:absolute;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:10px;animation:in .8s .4s ease-out both}
+.panel{display:grid;grid-template-columns:1fr 1fr;gap:8px;animation:in .2s ease-out}
+.status{position:absolute;left:0;right:0;bottom:calc(80px + env(safe-area-inset-bottom));text-align:center;font-size:13px;color:#73E8FF;pointer-events:none}
+.ctl{transition:background-color .2s,border-color .2s,transform .1s;white-space:nowrap}
+.ctl:active{transform:scale(.96)}
+@media (min-width:768px){
+  .title{left:40px;top:36px}
+  .dock{left:auto;right:32px;bottom:32px;align-items:flex-end}
+  .panel{width:340px}
+}
+@media (prefers-reduced-motion:reduce){.title,.dock,.panel{animation:none}.ctl{transition:none}}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.loading{position:absolute;inset:0;display:grid;place-items:center;margin:0;color:#73E8FF}
