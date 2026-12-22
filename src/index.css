@@ -1,6 +1,0 @@
-@import "tailwindcss";
-html,body,#root{height:100%;margin:0;background:#07152F;color:#F5FAFF;font-family:Manrope,system-ui,sans-serif}
-h1{font-family:Fraunces,Georgia,serif;font-weight:300}
-.ctl{min-height:44px;padding:0 16px;border-radius:99px;font-size:14px;border:1px solid #f5faff33;background:#07152fb3;cursor:pointer}
-.ctl:hover{border-color:#73E8FF}.ctl:focus-visible{outline:2px solid #F5D78E;outline-offset:2px}
-.ctl[aria-pressed="true"]{background:#F5D78E;color:#07152F}
